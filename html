@@ -1,0 +1,26 @@
+<form id="task-form">
+  <input id="task-title" placeholder="New task" autocomplete="off">
+  <select id="task-priority">
+    <option value="low">Low</option>
+    <option value="medium" selected>Medium</option>
+    <option value="high">High</option>
+  </select>
+  <button type="submit">Add task</button>
+</form>
+
+<main class="board" id="board">
+  <section class="column" data-status="todo">
+    <h2>To Do <span class="count">0</span></h2>
+    <div class="task-list"></div>
+  </section>
+
+  <section class="column" data-status="doing">
+    <h2>Doing <span class="count">0</span></h2>
+    <div class="task-list"></div>
+  </section>
+
+  <section class="column" data-status="done">
+    <h2>Done <span class="count">0</span></h2>
+    <div class="task-list"></div>
+  </section>
+</main>
